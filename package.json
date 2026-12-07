@@ -1,0 +1,15 @@
+{
+  "name": "stockflow-enterprise-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "StockFlow Enterprise Inventory, POS Billing & Warehouse Management System (Vercel Full-Stack Ready)",
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "seed": "cd server && npm run seed",
+    "test": "cd server && npm test"
+  }
+}

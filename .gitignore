@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+coverage/
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+uploads/
+.data/
+.mongodb-data/
+INTERVIEW_GUIDE.md
+StockFlow.postman_collection.json
